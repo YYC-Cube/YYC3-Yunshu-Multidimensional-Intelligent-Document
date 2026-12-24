@@ -1,6 +1,23 @@
 # YYC³ 云枢多维文档系统
 
-![YYC³ 云枢多维文档系统](./public/yyc3-family.png)
+<p align="center">
+  <img src="public/yyc3-family.png" alt="YYC³ Family" width="100%" />
+</p>
+<!-- yyc3:standard-badges -->
+<p align="center">
+  <a href="https://github.com/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document/actions/workflows/deploy-pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document/deploy-pages.yml?branch=main&style=flat-square&label=Pages" alt="Pages"></a>
+  <a href="https://yunshu.yyc3.top"><img src="https://img.shields.io/badge/site-yunshu.yyc3.top-00d4ff?style=flat-square&logo=githubpages&logoColor=white" alt="Live Site"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document"><img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document?style=flat-square" alt="Last Commit"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document"><img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document?style=flat-square" alt="Top Language"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document"><img src="https://img.shields.io/github/repo-size/YYC-Cube/YYC3-Yunshu-Multidimensional-Intelligent-Document?style=flat-square" alt="Repo Size"></a>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-orange?style=flat-square" alt="Contributing"></a>
+  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/code_of_conduct-v2.1-red?style=flat-square" alt="Code of Conduct"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-policy-blueviolet?style=flat-square" alt="Security"></a>
+</p>
+
 
 > **Yunshu Multidimensional Intelligent Document — 言语³云枢多维智能文档**
 >
@@ -285,3 +302,41 @@ limitations under the License.
 > *Words Initiate Quadrants, Language Serves as Core for the Future*
 >
 > **© 2025-2026 YanYuCloudCube™. All Rights Reserved.**
+
+<!-- yyc3:architecture -->
+## 🧭 图标可视化架构
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🧭 API 与路由层    IMPLEMENTATION/src/api/ · api-server.js     │
+├──────────────────────────────────────────────────────────────┤
+│  🤝 协作与权限      collaboration/permission-control · realtime│
+│  📊 数据与模型      data/table-processor · document-model       │
+├──────────────────────────────────────────────────────────────┤
+│  🧠 核心与同步      core/sync-engine · multi-platform · font    │
+│  🌍 多语言与导出    i18n/engine · export/export-manager         │
+└──────────────────────────────────────────────────────────────┘
+```
+
+- **入口**：`IMPLEMENTATION/src/api/api-server.js`（Express 5）。
+- **能力域**：文档协作、数据模型、同步引擎、i18n、导出与可视化排版。
+- **文档**：`docs/` 下 00–07 主题目录 + 团队规范引用。
+
+<!-- yyc3:dev-docs -->
+## 📚 开发文档
+
+| 文档 | 说明 |
+| --- | --- |
+| [00-项目现状审核报告](docs/yyc3-top-20261224/00-项目现状审核报告.md) | 基线、文档/CI/安全现状审核 |
+| [01-任务规划与节点目标](docs/yyc3-top-20261224/01-任务规划与节点目标.md) | 目标、节点与验收标准 |
+| [02-执行日志与进度跟踪](docs/yyc3-top-20261224/02-执行日志与进度跟踪.md) | 实施记录与验证证据 |
+| [03-总结文档与状态同步](docs/yyc3-top-20261224/03-总结文档与状态同步.md) | 交付总结、残留与交接 |
+
+社区规范：[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [许可证](LICENSE)
+
+---
+
+> ***YanYuCloudCube***
+> *言启象限 | 语枢未来*
+> *Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元*
